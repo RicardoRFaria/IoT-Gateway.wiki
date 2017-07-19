@@ -25,6 +25,12 @@ Atualmente, destacam-se alguns players no cenário de IoT Gateways, são eles pr
 * [Intel® IoT Gateway Technology](https://www.intel.com.br/content/www/br/pt/embedded/solutions/iot-gateway/overview.html) 
 Solução corporativa da Intel para solução de questões relacionadas a segurança em IoT distribuída em hardware próprio.
 
+## Objetivos do projeto
+Ser um smart gateway de uso simples, onde usuários cadastrem ações baseados nos dados enviados por um sensor cadastrado.
+Como meta inicial, daremos suporte a 2 tipos de ações, são elas:
+1. Envio de SMS
+2. Envio de Email
+
 ## Decisões arquiteturais
 
 ### Porquê node.js?
