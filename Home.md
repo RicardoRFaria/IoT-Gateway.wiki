@@ -49,4 +49,4 @@ Decisões como a de não inserir nenhum processo de build, foram tomadas para qu
 
 ## Modelo de dados
 O modelo de dados foi feito com a intenção de tornar a configuração de triggers para os eventos mais fácil e plugável.
-![Modelo](https://www.lucidchart.com/publicSegments/view/037eb6a7-43b4-4c73-a9c6-9621e9f28de2/image.jpeg)
+![Modelo](https://www.lucidchart.com/publicSegments/view/b5e31b11-d3e1-48a7-860d-679d94233f48/image.jpeg)
